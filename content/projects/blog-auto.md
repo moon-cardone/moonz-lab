@@ -4,7 +4,7 @@ name: 블로그 자동 포스팅
 slug: blog-auto
 aliases: blog_auto, 새벽 연장
 summary: 조사부터 초안·검수까지 돕는 도구
-status: 운영 중
+status: 멈춤
 tools: Python, Apps Script, Codex, 텔레그램
 order: 2
 ---
